@@ -1,8 +1,8 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  namespace: {{.Values.namespace }}
   name: {{.Values.name }}-nginx-deployment
+  namespace: {{.Values.namespace }}
   labels:
     app: {{.Values.name }}-nginx
 spec:
@@ -15,8 +15,8 @@ spec:
       namespace: {{.Values.namespace }}
       labels:
         app: {{.Values.name }}-nginx
-  spec:
-    containers:
+    spec:
+      containers:
       - name: {{.Values.name }}-nginx
         image: nginx:1.14.2
         ports:

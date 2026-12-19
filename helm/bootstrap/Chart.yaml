@@ -25,4 +25,4 @@ appVersion: "1.16.0"
 dependencies:
   - name: eck-operator
     version: "2.13.0"
-    repository: https://heml.elastic.co
+    repository: https://helm.elastic.co

@@ -9,7 +9,7 @@ spec:
   replicas: {{.Values.capp.replicas }}
   selector:
     matchLabels:
-    app: {{.Values.name }}-capp
+      app: {{.Values.name }}-capp
   template:
     metadata:
       namespace: {{.Values.namespace }}

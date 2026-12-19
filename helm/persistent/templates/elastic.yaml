@@ -13,14 +13,14 @@ spec:
   - name: default
     count: {{ .Values.elastic.replicas }}
     podTemplate:
-    spec:
-      containers:
-      - name: elasticsearch
-        resources:
-          requests:
+      spec:
+        containers:
+        - name: elasticsearch
+          resources:
+            requests:
+              memory: 2Gi
+              cpu: 1
+          limits:
             memory: 2Gi
-            cpu: 1
-        limits:
-          memory: 2Gi
-config:
-  node.store.allow_mmap: false
+    config:
+      node.store.allow_mmap: false

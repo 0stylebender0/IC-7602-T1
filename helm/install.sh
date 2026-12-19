@@ -1,3 +1,4 @@
+echo "================== bootstrap =================="
 cd bootstrap
 rm -rf Chart.lock
 rm -rf charts
@@ -7,6 +8,7 @@ helm upgrade --install bootstrap bootstrap
 echo
 sleep 20
 
+echo "================== persistent =================="
 cd persistent
 rm -rf Chart.lock
 rm -rf charts
@@ -16,6 +18,7 @@ helm upgrade --install persistent persistent
 echo
 sleep 20
 
+echo "================== app =================="
 cd app
 rm -rf Chart.lock
 rm -rf charts
