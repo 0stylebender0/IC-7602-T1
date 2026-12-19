@@ -1,4 +1,4 @@
-# Recomendaciones y Conclusiones - Tarea Corta I
+# Tarea Corta I
 
 **Curso:** Redes (IC 7602) - Verano 2026-2027
 **Tecnológico de Costa Rica - Escuela de Ingeniería en Computación**
