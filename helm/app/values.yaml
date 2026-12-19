@@ -1,0 +1,11 @@
+name: turing
+namespace: default
+nginx:
+  replicas: 1
+capp:
+  replicas: 1
+  image: dmcp0000/capp:latest
+api:
+  image: dcmp0000/api:latest
+  replicas: 1
+  port: 8080
